@@ -1,0 +1,42 @@
+@import "./kit/base.css";
+
+:root {
+  --bg: #fff3e3;
+  --paper: #ffffff;
+  --line: #f0d9bd;
+  --sand: #f7e2c6;
+  --ink: #1e2a3a;
+  --muted: #4b5a6e;
+  --accent: #d9561a;
+  --accent-dark: #9e3d10;
+  --accent-ink: #ffffff;
+  --reward: #147f7a;
+  --reward-ink: #ffffff;
+  --good: #147f7a;
+  --dark: #1e2a3a;
+  --on-dark: #fff3e3;
+  --head: "Rubik", system-ui, sans-serif;
+  --body: "Rubik", system-ui, sans-serif;
+}
+h1, h2, h3 { font-weight: 800; }
+.btn { border-width: 2.5px; font-weight: 600; }
+.btn.primary { font-weight: 800; font-size: 20px; }
+.btn.reward { background: #fff; color: var(--ink); border: 2.5px solid var(--good); }
+.title-art { margin: 0 -18px; height: min(420px, 46vh); flex-shrink: 0; }
+.big-title { font-size: 52px; font-weight: 900; line-height: 0.95; letter-spacing: -1px; }
+.big-title em { color: var(--accent); font-style: normal; }
+.tower { flex: 1; min-height: 0; margin: 10px 0; border-radius: 20px; background: #2a3b52; position: relative; overflow: hidden; touch-action: none; }
+.tower canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tower .hint { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 8px; pointer-events: none; transition: opacity 0.4s; white-space: nowrap; }
+.mood { display: flex; align-items: center; gap: 8px; background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: 6px 10px; flex-shrink: 0; font-size: 13px; font-weight: 600; }
+.mood .timebar { flex: 1; background: var(--line); }
+.mood .timebar i { background: linear-gradient(90deg, #147f7a, #f2c14e); }
+.lifts { display: flex; gap: 8px; flex-shrink: 0; }
+.lift { flex: 1; background: #fff; border: 2.5px solid var(--line); border-radius: 12px; padding: 6px 8px; text-align: left; font-family: var(--body); color: var(--ink); }
+.lift b { display: block; font-weight: 800; font-size: 15px; }
+.lift span { font-size: 12.5px; color: var(--muted); }
+.lift.sel { box-shadow: 0 0 0 3px rgba(217, 86, 26, 0.35); }
+.report { background: #1e2a3a; color: #fff3e3; border-radius: 20px; padding: 16px; }
+.report .eyebrow { color: #f2c14e; }
+.report h1 { font-size: 36px; font-weight: 900; line-height: 1.05; }
+.report p { color: #c9d3e4; }

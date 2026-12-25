@@ -1,0 +1,29 @@
+Elevator Rush is a lift dispatching game. People turn up on every floor of an office tower with a tag showing where they're going. You run the lifts. Tap a lift, tap a floor, and it goes there: it picks everyone up, then drops each rider at their floor.
+
+HOW IT WORKS
+• Tap a floor to send the selected lift there; tap a lift to choose it
+• A lift picks up everyone waiting and takes each rider to the floor on their tag
+• Watch the tags: a red one means someone is getting cross
+• Leave people waiting too long and they take the stairs
+
+RUSH HOURS
+• A morning rush from the lobby up, a lunch rush all over, an evening rush back down
+• Keep three in four riders happy to move on
+• Clear all three rushes to open the next, taller tower
+
+TWELVE TOWERS
+• From Harbour Tower to Skyline One, each with more floors and more people
+• Bigger lifts in the taller towers
+
+UPGRADES
+• Faster doors, so lifts load quicker at every stop
+• A fourth shaft for one more lift
+• An express lift that runs at double speed
+
+FREE, FAIR ADS
+• Free to play, with no in-app purchases
+• A small banner on menu screens only, never during a rush
+• Watch an optional video to double a rush's coins
+• An occasional full-screen ad between rushes, never in the first three
+
+Quick rushes of a minute or two. No account and no sign-up. Works offline. Your progress stays on your phone.
